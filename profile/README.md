@@ -16,7 +16,7 @@ npm install --global renhq
 ren up
 ```
 
-On macOS, install the native app:
+On macOS, keep ren running with `ren service install` (needs Node 22.16+), then install the native app:
 
 ```sh
 brew install --cask renhq-dev/tap/ren
